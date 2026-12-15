@@ -60,8 +60,9 @@ job. I'm bringing that habit to photonics reliability.
 ### Talk to me
 
 Full design files and simulation code are kept private. If you work in silicon photonics, test or reliability and want to see
-them or compare notes, reach me through my GitHub profile:
-[github.com/HW0006](https://github.com/HW0006).
+them or compare notes, leave me a message in this repo's
+[Discussions](https://github.com/HW0006/ring-resonator-showcase/discussions)
+and I'll reply there.
 
 ### Credits
 
@@ -104,7 +105,7 @@ W. Bogaerts et al., "Silicon microring resonators," *Laser & Photonics Reviews*
 
 ### 聯絡我
 
-完整的設計檔和模擬程式碼都放在私人 repo。如果你在矽光子、測試或可靠度領域，想看這些資料或交流，請透過我的 GitHub 個人頁聯絡：[github.com/HW0006](https://github.com/HW0006)。
+完整的設計檔和模擬程式碼都放在私人 repo。如果你在矽光子、測試或可靠度領域，想看這些資料或交流，請在這個 repo 的 [Discussions](https://github.com/HW0006/ring-resonator-showcase/discussions) 留言，我會在那裡回覆。
 
 ### 致謝
 
