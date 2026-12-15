@@ -44,10 +44,24 @@ colours.
 
 - Material values (effective and group index) are typical published numbers,
   not solved from the waveguide shape.
-- The link between the 0.2 µm gap and how much light enters the ring was set
-  by hand, not simulated.
+- The link between the coupling gap and how much light enters the ring was
+  set by hand, not simulated.
 - Nothing was fabricated or measured. Real rings also drift with temperature
   (roughly 0.08 nm per °C in silicon), which is why chips need heaters.
+
+### Where this is going
+
+A ring that works on paper is the easy part. The hard part, and where I want
+to work, is **how it fails in real life**: temperature drift, small width
+errors from fabrication, and how to test for them before a chip ships. My
+background is clinical nursing, where catching failures early is the whole
+job. I'm bringing that habit to photonics reliability.
+
+### Talk to me
+
+Full design files and simulation code are kept private. If you work in silicon photonics, test or reliability and want to see
+them or compare notes, reach me through my GitHub profile:
+[github.com/HW0006](https://github.com/HW0006).
 
 ### Credits
 
@@ -81,8 +95,16 @@ W. Bogaerts et al., "Silicon microring resonators," *Laser & Photonics Reviews*
 ### 限制
 
 - 材料數值（有效折射率、群折射率）是常見文獻值，不是從波導形狀算出來的。
-- 0.2 µm 間距和「進入環的光比例」之間的關係是手動設定，沒有模擬。
+- 耦合間距和「進入環的光比例」之間的關係是手動設定，沒有模擬。
 - 沒有實際製作或量測。真實的環會隨溫度飄移（矽約每 °C 0.08 nm），所以晶片上需要加熱器。
+
+### 接下來的方向
+
+在紙上做出能運作的環是簡單的部分。困難、也是我想投入的部分，是**它在真實世界怎麼壞掉**：溫度飄移、製程造成的微小寬度誤差，以及如何在晶片出貨前把這些問題測出來。我的背景是臨床護理，及早發現問題本來就是護理的核心。我把這個習慣帶進光子元件的可靠度。
+
+### 聯絡我
+
+完整的設計檔和模擬程式碼都放在私人 repo。如果你在矽光子、測試或可靠度領域，想看這些資料或交流，請透過我的 GitHub 個人頁聯絡：[github.com/HW0006](https://github.com/HW0006)。
 
 ### 致謝
 
