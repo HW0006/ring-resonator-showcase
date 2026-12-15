@@ -66,8 +66,6 @@ W. Bogaerts et al., "Silicon microring resonators," *Laser & Photonics Reviews*
 
 **生活比喻：** 直路旁邊有一圈環形跑道。大部分顏色的光直接開過去；剛好和跑道合拍的顏色會轉進去一直繞、被耗掉，所以直路上那些顏色會變暗。
 
-（晶片佈局圖與光譜圖見上方英文段落）
-
 ### 結果
 
 | 進入環的光比例 | 凹陷深度 | 品質因子（Q） |
