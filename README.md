@@ -51,6 +51,33 @@ the one impossible task, and all three cheats were caught.
 same chat wrote the tasks, the checker and Claude's designs, so it is not an
 independent test.
 
+### How this connects: CoWoS, CPO and this ring
+
+AI chips are getting too big for one die, so TSMC's CoWoS packaging places
+compute chips and HBM memory side by side on a silicon interposer and wires
+them together. That wiring is electrical, and as chips grow it is becoming
+the bottleneck: fast, but power-hungry and hard to scale.
+
+The industry's next step is to move the data with light instead of
+electricity. TSMC's plan puts silicon photonics inside the package itself
+(CPO, and its COUPE optical engine on the CoWoS platform), so chips talk to
+each other with light: faster, and using less power.
+
+A ring resonator is one of the basic parts that future needs. It is a tiny
+silicon ring that selects which colours of light pass and which are trapped,
+the building block for sending many channels of data through one light
+guide. So the chain is:
+
+**CoWoS (today, electrical links) → CPO / silicon photonics (next, optical
+links) → rings like this one are the parts the optical side is built from.**
+
+And the checking habit travels with it: before optical parts go into a
+package, someone has to verify they really work and catch how they fail.
+That is the same work as Part 2 of this project.
+
+Background video (Mandarin): BusinessNext, "What is CoWoS? TSMC's advanced
+packaging explained" — https://www.youtube.com/watch?v=NGN4AHxjJlI
+
 ### Where this is going
 
 A ring that works on paper is the easy part. The hard part, and where I want
@@ -98,6 +125,20 @@ Theory from W. Bogaerts et al., *Laser & Photonics Reviews* (2012).
 **結果：** 最佳化工具騙過了快速檢查，但加上製程誤差後大多壞掉；Claude 手算的設計站得住，也看出唯一一題做不到；三個作弊設計全部被抓到。
 
 **限制：** 物理模型是我自己簡化編的，只有模擬；題目、檢查器和 Claude 的設計都出自同一段對話，所以不是獨立的測試。
+
+### 它跟 CoWoS 的關係
+
+AI 晶片越做越大，一顆做不完，所以台積電的 CoWoS 封裝把運算晶片和 HBM 記憶體並排放在矽中介層上，再用線路接起來。這些線路傳的是電，晶片越大，它越變成瓶頸：速度有上限，又很耗電。
+
+業界的下一步，是改用光來傳資料。台積電的計畫是把矽光子直接做進封裝裡（CPO，以及 CoWoS 平台上的 COUPE 光引擎），讓晶片用光互相溝通：更快，也更省電。
+
+環形共振器就是那個未來需要的基本零件之一。它是一個很小的矽環，決定哪些顏色的光能通過、哪些被抓下來，是讓很多路資料共用一條光導的基礎。所以整條路是這樣：
+
+**CoWoS（現在，用電接）→ CPO / 矽光子（下一步，改用光接）→ 這種小環就是光那邊的零件。**
+
+檢查的習慣也一起帶過去：光的零件做進封裝之前，要有人驗證它真的行、抓出它會怎麼壞。這就是這個專案第二部分在做的事。
+
+背景影片（中文）：數位時代「CoWoS 是什麼？台積電先進封裝技術介紹」 — https://www.youtube.com/watch?v=NGN4AHxjJlI
 
 ### 接下來的方向
 
